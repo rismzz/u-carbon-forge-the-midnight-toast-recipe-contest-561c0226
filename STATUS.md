@@ -44,3 +44,7 @@
 ## SIAP SUBMIT — menunggu agen utama
 - Kode + repo + About + uji lokal SELESAI dan terverifikasi. Yang tertahan: bundle transkrip (prompt run record) dan kit check — keduanya di tangan agen utama.
 - Batas submit harian: max_per_day 5.
+
+## SUBMITTED 2026-12-02 ~22:15 WIB (batch 21:22)
+- Main agent: kit check v1 GAGAL thinking_reproduces (42/774.046 baris) — penyebab: kit/ ter-commit di repo. Perbaikan: git rm --cached kit/ + .gitignore, commit 6784fcd, re-bundle v2 --muse-usage 10 rows (sha256 302cf5104910b661), kit check fresh 14 passed, 0 failed (reproduces 65.4% 55/84, run_record PASS, priced 10 rows).
+- Submit DITERIMA: submission 01a23752-4c10-75df-ba49-fbb3473b3969, claim AF-NRC9N-WEPZP-EG23S-QWBG4, commit 6784fcdb26058649d48b6bbb2479a386d5a4a6fd, stage submitted (server checks masih processing saat submit — grading queue). $2, tutup 3 Des 21:00 WIB.
